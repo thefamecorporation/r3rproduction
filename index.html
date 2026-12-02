@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R3R Production — Le label de The Fame Corporation</title>
+<meta name="description" content="R3R Production — Le label de The Fame Corporation. 5 artistes : Steve Fame, Fame Style, Chikas, El-Padre de la Cornus et King Cognac Bear.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thastevefame.github.io/r3rproduction/">
+<meta property="og:title" content="R3R Production — Le label de The Fame Corporation">
+<meta property="og:description" content="R3R Production — 5 artistes. Un seul label.">
+<meta property="og:image" content="https://thastevefame.github.io/r3rproduction/assets/og-r3rproduction.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="R3R Production — Le label de The Fame Corporation">
+<meta name="twitter:description" content="R3R Production — 5 artistes. Un seul label.">
+<meta name="twitter:image" content="https://thastevefame.github.io/r3rproduction/assets/og-r3rproduction.jpg">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;height:auto}
+a{color:#d4af37;text-decoration:none}
+a:hover{color:#ff2e4d;text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 40px}
+.lang{text-align:center;padding:18px 0 0}
+.lang button{background:transparent;color:#fff;border:1px solid #d4af37;border-radius:999px;padding:6px 16px;margin:0 4px;cursor:pointer;font-weight:bold}
+.lang button.active{background:#ff2e4d;border-color:#ff2e4d;color:#fff}
+header{text-align:center;padding:24px 0 8px}
+.logo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid #d4af37;box-shadow:0 0 30px rgba(255,46,77,.45)}
+h1{font-size:clamp(2rem,6vw,3.4rem);letter-spacing:.12em;margin:22px 0 6px}
+h1 .red{color:#ff2e4d}
+.tagline{font-size:1.2rem;color:#d4af37;margin:0 0 18px}
+.omega-badge{display:inline-block;background:#14532d;border:1px solid #22c55e;color:#fff;font-weight:bold;border-radius:999px;padding:6px 16px;margin:14px 0 4px;font-size:.9rem;max-width:calc(100vw - 32px)}
+.omega-badge.is-local{background:#3a2f00;border-color:#d4af37}
+nav{text-align:center;padding:10px 0 26px}
+nav a{color:#fff;margin:0 12px;font-weight:bold;white-space:nowrap}
+nav a:hover{color:#ff2e4d}
+.hero{background:#111;border:1px solid #d4af37;border-radius:16px;padding:28px 24px;text-align:center;margin-bottom:36px}
+.hero .kicker{color:#ff2e4d;letter-spacing:.25em;font-weight:bold;font-size:.85rem;text-transform:uppercase}
+.hero h2{margin:10px 0;font-size:clamp(1.5rem,4vw,2.2rem)}
+.hero p{margin:8px 0}
+section{margin-bottom:44px}
+h2.sec{color:#ff2e4d;font-size:1.8rem;border-bottom:2px solid #d4af37;padding-bottom:8px;margin-bottom:18px}
+.card{background:#111;border:1px solid #333;border-top:3px solid #ff2e4d;border-radius:14px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.artist img.cover{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;display:block;margin-bottom:14px}
+.artist h3{margin:0 0 4px;font-size:1.4rem}
+.artist .role{color:#d4af37;margin:0 0 12px;font-weight:bold}
+.artist ul{margin:0 0 14px;padding-left:20px}
+.artist li{margin-bottom:6px}
+.artist .links a{display:inline-block;margin-right:14px;font-weight:bold}
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #d4af37;display:block;margin-bottom:14px}
+.badge{display:inline-block;background:#ff2e4d;color:#fff;font-weight:bold;border-radius:999px;padding:4px 12px;font-size:.85rem;margin-bottom:10px}
+.gold{color:#d4af37;font-weight:bold}
+.double{border:2px solid #d4af37}
+.double h3{margin-top:0;color:#d4af37}
+.countdown{background:#111;border:1px solid #d4af37;border-radius:12px;padding:16px 20px;text-align:center;margin-bottom:20px}
+.cd-label{color:#ff2e4d;letter-spacing:.2em;font-weight:bold;font-size:.85rem;text-transform:uppercase;margin:0 0 6px}
+.cd-num{font-size:clamp(1.4rem,5vw,2rem);color:#fff;font-weight:bold;margin:0 0 6px;font-variant-numeric:tabular-nums}
+.cd-date{color:#d4af37;margin:0}
+.cd-inline{color:#ff2e4d;font-weight:bold;font-variant-numeric:tabular-nums}
+.reach{font-size:.8rem;color:#d4af37;white-space:nowrap}
+.reach.is-ok{color:#4ade80}
+#news-list{list-style:none;padding:0;margin:0}
+#news-list li{margin-bottom:12px}
+.links-list{list-style:none;padding:0;margin:0}
+.links-list li{margin-bottom:12px}
+.share{text-align:center;margin-bottom:44px}
+.share .kicker{color:#ff2e4d;letter-spacing:.25em;font-weight:bold;font-size:.85rem;text-transform:uppercase}
+.share-buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
+.share-btn{display:inline-block;padding:10px 18px;border:1px solid #d4af37;border-radius:24px;color:#fff;text-decoration:none;font-size:14px;font-weight:700;background:#111;font-family:inherit;cursor:pointer}
+.share-btn:hover{background:#d4af37;color:#000;text-decoration:none}
+.share-btn.copy{background:#ff2e4d;border-color:#ff2e4d;color:#fff}
+.share-btn.copy:hover{background:#e01e3d;color:#fff}
+footer{text-align:center;border-top:1px solid #333;padding:32px 20px 40px;color:#ccc}
+footer img{width:90px;height:90px;border-radius:50%;object-fit:cover;border:2px solid #d4af37;margin-bottom:14px}
+footer p{margin:6px 0}
+#omega-chat-btn{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#ff2e4d;color:#fff;border:2px solid #d4af37;font-size:26px;font-weight:bold;cursor:pointer;z-index:1000;box-shadow:0 4px 18px rgba(255,46,77,.5);font-family:inherit}
+#omega-chat{position:fixed;right:18px;bottom:86px;width:420px;max-width:calc(100vw - 36px);height:560px;max-height:calc(100vh - 120px);background:#111;border:1px solid #d4af37;border-radius:14px;display:flex;flex-direction:column;z-index:1000;overflow:hidden}
+#omega-chat[hidden]{display:none}
+.chat-head{display:flex;align-items:center;gap:8px;background:#ff2e4d;color:#fff;padding:10px 12px;font-weight:bold}
+.chat-mode{margin-left:auto;font-size:.8rem;background:#000;border-radius:999px;padding:2px 10px}
+.chat-mode.is-online{color:#4ade80}
+.chat-mode.is-local{color:#d4af37}
+#omega-chat-close{background:transparent;border:none;color:#fff;font-size:20px;cursor:pointer;line-height:1}
+#omega-chat-log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.chat-msg{max-width:88%;padding:8px 12px;border-radius:12px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word}
+.chat-user{align-self:flex-end;background:#ff2e4d;color:#fff}
+.chat-omega{align-self:flex-start;background:#222;border:1px solid #333}
+.chat-suggest{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+.chat-suggest button{background:#000;border:1px solid #d4af37;color:#d4af37;border-radius:999px;padding:5px 10px;font-size:.8rem;cursor:pointer;font-family:inherit}
+.chat-suggest button:hover{background:#d4af37;color:#000}
+#omega-chat-form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid #333}
+#omega-chat-input{flex:1;min-width:0;background:#000;color:#fff;border:1px solid #333;border-radius:999px;padding:8px 12px;font-family:inherit}
+#omega-chat-form button{background:#ff2e4d;color:#fff;border:none;border-radius:999px;padding:8px 16px;font-weight:bold;cursor:pointer;font-family:inherit}
+@media (max-width:720px){#omega-chat{right:0;bottom:0;width:100%;max-width:100%;height:100%;max-height:100%;border-radius:0}}
+@media (max-width:600px){.wrap{padding:0 14px 32px}nav a{margin:0 7px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="lang"><button id="btn-fr" class="active" onclick="setLang('fr')">FR</button><button id="btn-en" onclick="setLang('en')">EN</button></div>
+<header>
+<!-- Logo officiel R3R Production : vrai fichier local assets/1611_20_caac.jpg (même visuel que le fichier distant thefamecorporation). -->
+<img class="logo" src="assets/1611_20_caac.jpg" alt="Logo officiel R3R Production">
+<h1>R3R <span class="red">PRODUCTION</span></h1>
+<p class="tagline" data-fr="Le label de The Fame Corporation" data-en="The label of The Fame Corporation">Le label de The Fame Corporation</p>
+<div id="omega-badge" class="omega-badge"><span class="badge-text">OMEGA AI — vérification…</span><span class="badge-time"></span></div>
+</header>
+<nav>
+<a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
+<a href="#sortie" data-fr="Double sortie" data-en="Double release">Double sortie</a>
+<a href="#artistes" data-fr="Artistes" data-en="Artists">Artistes</a>
+<a href="#nouveautes" data-fr="Nouveautés" data-en="What's new">Nouveautés</a>
+<a href="#liens" data-fr="Liens" data-en="Links">Liens</a>
+</nav>
+<main>
+<div class="hero">
+<p class="kicker">R3R Production</p>
+<h2 data-fr="5 artistes. Un seul label." data-en="5 artists. One label.">5 artistes. Un seul label.</h2>
+<p data-fr="Le label de disques fondé par Steve Pronovost, une division de The Fame Corporation." data-en="The record label founded by Steve Pronovost, a division of The Fame Corporation.">Le label de disques fondé par Steve Pronovost, une division de The Fame Corporation.</p>
+<p><span class="gold" data-fr="Double sortie le vendredi 4 décembre 2026 :" data-en="Double release on Friday, December 4, 2026:">Double sortie le vendredi 4 décembre 2026 :</span> <span data-fr="le EP FUSION PURE de Chikas et l'album Zone du Gourou d'El-Padré de la Cornus." data-en="Chikas' EP FUSION PURE and El-Padré de la Cornus' album Zone du Gourou.">le EP FUSION PURE de Chikas et l'album Zone du Gourou d'El-Padré de la Cornus.</span></p>
+</div>
+<section id="apropos">
+<h2 class="sec" data-fr="À propos" data-en="About">À propos</h2>
+<div class="card">
+<p data-fr="R3R Production est le label de disques fondé par Steve Pronovost, une division de The Fame Corporation." data-en="R3R Production is the record label founded by Steve Pronovost, a division of The Fame Corporation.">R3R Production est le label de disques fondé par Steve Pronovost, une division de The Fame Corporation.</p>
+<p><span data-fr="Siège social :" data-en="Head office:">Siège social :</span> 734 rue de Tonnancour, Trois-Rivières, Québec, Canada G9A 4P6</p>
+<p><span data-fr="Le label compte 5 artistes : Steve Fame, Fame Style, Chikas, El-Padre de la Cornus et King Cognac Bear." data-en="The label has 5 artists: Steve Fame, Fame Style, Chikas, El-Padre de la Cornus and King Cognac Bear.">Le label compte 5 artistes : Steve Fame, Fame Style, Chikas, El-Padre de la Cornus et King Cognac Bear.</span></p>
+<p>Instagram : <a href="https://www.instagram.com/officialr3rproduction">@officialr3rproduction</a> — <span data-live="followers:instagramR3R" data-fr="9 abonnés — vérifié le 24 nov. 2026" data-en="9 followers — verified Nov 24, 2026">9 abonnés — vérifié le 24 nov. 2026</span><br>X : <a href="https://x.com/R3RProduction">@R3RProduction</a> — <span data-live="followers:x" data-fr="47 abonnés — vérifié le 30 nov. 2026" data-en="47 followers — verified Nov 30, 2026">47 abonnés — vérifié le 30 nov. 2026</span></p>
+</div>
+</section>
+<section id="sortie">
+<h2 class="sec" data-fr="Double sortie — vendredi 4 décembre 2026" data-en="Double release — Friday, December 4, 2026">Double sortie — vendredi 4 décembre 2026</h2>
+<div class="countdown">
+<p class="cd-label" data-fr="Double sortie dans :" data-en="Double release in:">Double sortie dans :</p>
+<p class="cd-num" data-countdown="release">…</p>
+<p class="cd-date" data-fr="Vendredi 4 décembre 2026, 00 h 00 (heure de Toronto)" data-en="Friday, December 4, 2026, 12:00 a.m. (Toronto time)">Vendredi 4 décembre 2026, 00 h 00 (heure de Toronto)</p>
+</div>
+<div class="grid">
+<div class="card double"><span class="badge">4 DÉC. 2026</span><h3>Chikas — FUSION PURE</h3><p data-fr="EP de 5 titres, dont Loin de ton Ombre en français." data-en="EP of 5 tracks, including Loin de ton Ombre in French.">EP de 5 titres, dont Loin de ton Ombre en français.</p><p><span data-fr="Single FUSION PURE déjà sorti le 29 nov. 2026 —" data-en="Single FUSION PURE already out Nov. 29, 2026 —">Single FUSION PURE déjà sorti le 29 nov. 2026 —</span> <a href="https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P" target="_blank" rel="noopener">Spotify</a></p></div>
+<div class="card double"><span class="badge">4 DÉC. 2026</span><h3>El-Padré de la Cornus — Zone du Gourou</h3><p data-fr="Album de 20 titres, produit par Steve Pronovost. Hip-Hop/Rap, sans contenu explicite." data-en="Album of 20 tracks, produced by Steve Pronovost. Hip-Hop/Rap, no explicit content.">Album de 20 titres, produit par Steve Pronovost. Hip-Hop/Rap, sans contenu explicite.</p></div>
+</div>
+</section>
+<section id="artistes">
+<h2 class="sec" data-fr="Nos artistes" data-en="Our artists">Nos artistes</h2>
+<div class="grid">
+<article class="card artist">
+<img class="avatar" src="assets/user-profile-reference.jpg" alt="Steve Fame">
+<h3>Steve Fame</h3>
+<p class="role" data-fr="Rappeur et producteur, fondateur du label" data-en="Rapper and producer, founder of the label">Rappeur et producteur, fondateur du label</p>
+<ul>
+<li><span data-live="listeners:steve-fame" data-fr="70 auditeurs mensuels sur Spotify (nov. 2026)" data-en="70 monthly listeners on Spotify (Nov. 2026)">70 auditeurs mensuels sur Spotify (nov. 2026)</span></li>
+<li><span data-live="toptracks:steve-fame" data-fr="Titres les plus écoutés : Killin Everythin (32 963), In2thaMic (15 356), 80 Barz Challenge (6 828)" data-en="Top tracks: Killin Everythin (32,963), In2thaMic (15,356), 80 Barz Challenge (6,828)">Titres les plus écoutés : Killin Everythin (32 963), In2thaMic (15 356), 80 Barz Challenge (6 828)</span></li>
+<li><span data-fr="Album Tha Album (30 janv. 2026)" data-en="Album Tha Album (Jan. 30, 2026)">Album Tha Album (30 janv. 2026)</span></li>
+<li><span data-fr="Prochain album Stronger (2028)" data-en="Next album Stronger (2028)">Prochain album Stronger (2028)</span></li>
+<li><span data-fr="En spectacle : 12 déc. 2026, Bar Hôtel Victoria, Joliette (en première partie de L'Gros et Timal Garnier)" data-en="Live: Dec. 12, 2026, Bar Hôtel Victoria, Joliette (opening for L'Gros and Timal Garnier)">En spectacle : 12 déc. 2026, Bar Hôtel Victoria, Joliette (en première partie de L'Gros et Timal Garnier)</span> — <a href="https://lepointdevente.com/billets/shownoeljoliette" target="_blank" rel="noopener">Billets</a></li>
+<li><span data-fr="Compte à rebours du show — 12 déc. 2026 :" data-en="Show countdown — Dec. 12, 2026:">Compte à rebours du show — 12 déc. 2026 :</span> <span class="cd-inline" data-countdown="joliette">…</span></li>
+<li>Instagram : <a href="https://www.instagram.com/thastevefame">@thastevefame</a> — <span data-live="followers:instagramSteve" data-fr="1 441 abonnés — vérifié le 30 nov. 2026" data-en="1,441 followers — verified Nov 30, 2026">1 441 abonnés — vérifié le 30 nov. 2026</span></li>
+</ul>
+<p class="links"><a href="https://open.spotify.com/artist/6hOGe0aTYnHln54Ha3m1wo">Spotify</a></p>
+</article>
+<article class="card artist">
+<img class="cover" src="assets/teen-spirit-feed-1080x1350.jpg" alt="Fame Style — Smells Like Teen Spirit (remix)">
+<h3>Fame Style</h3>
+<p class="role">Spotify</p>
+<ul>
+<li><span data-live="listeners:fame-style" data-fr="1 428 auditeurs mensuels sur Spotify (nov. 2026)" data-en="1,428 monthly listeners on Spotify (Nov. 2026)">1 428 auditeurs mensuels sur Spotify (nov. 2026)</span></li>
+<li><span data-live="toptracks:fame-style" data-fr="Titres les plus écoutés : Faith to Black (17 719), Knocking on Heavens Door (1 080)" data-en="Top tracks: Faith to Black (17,719), Knocking on Heavens Door (1,080)">Titres les plus écoutés : Faith to Black (17 719), Knocking on Heavens Door (1 080)</span></li>
+<li><span data-fr="Remix Smells Like Teen Spirit (Nirvana), sorti le 27 nov. 2026" data-en="Remix Smells Like Teen Spirit (Nirvana), released Nov. 27, 2026">Remix Smells Like Teen Spirit (Nirvana), sorti le 27 nov. 2026</span></li>
+</ul>
+<p class="links"><a href="https://open.spotify.com/artist/4s5m8jQ2YbIdDW7LzLVs73">Spotify</a></p>
+</article>
+<article class="card artist">
+<img class="cover" src="assets/cover-720.jpg" alt="Chikas — FUSION PURE">
+<h3>Chikas</h3>
+<p class="role" data-fr="Artiste IA" data-en="AI artist">Artiste IA</p>
+<ul>
+<li><span data-fr="Son personnage est inspiré de la vie d'une amie de Steve." data-en="Her persona is inspired by the life of a friend of Steve.">Son personnage est inspiré de la vie d'une amie de Steve.</span></li>
+<li><span data-live="listeners:chikas" data-fr="Auditeurs mensuels non publiés" data-en="Monthly listeners not published">Auditeurs mensuels non publiés</span></li>
+<li><span data-fr="Single FUSION PURE sorti le 29 nov. 2026" data-en="Single FUSION PURE out Nov. 29, 2026">Single FUSION PURE sorti le 29 nov. 2026</span></li>
+<li><span data-fr="EP FUSION PURE (5 titres, dont Loin de ton Ombre en français) le ven. 4 déc. 2026" data-en="EP FUSION PURE (5 tracks, including Loin de ton Ombre in French) on Fri., Dec. 4, 2026">EP FUSION PURE (5 titres, dont Loin de ton Ombre en français) le ven. 4 déc. 2026</span></li>
+<li><span data-fr="Instrumentaux IA par Steve, paroles inspirées par sa colocataire — 50 % des redevances lui sont réservées." data-en="AI instrumentals by Steve, lyrics inspired by his roommate — 50% of royalties are reserved for her.">Instrumentaux IA par Steve, paroles inspirées par sa colocataire — 50 % des redevances lui sont réservées.</span></li>
+<li><span data-fr="Aucune entrevue possible (artiste IA)." data-en="No interview possible (AI artist).">Aucune entrevue possible (artiste IA).</span></li>
+</ul>
+<p class="links"><a href="https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P">Spotify</a></p>
+</article>
+<article class="card artist">
+<img class="cover" src="assets/zone-du-gourou-cover.jpg" alt="El-Padré de la Cornus — Zone du Gourou">
+<h3>El-Padré de la Cornus</h3>
+<p class="role" data-fr="Nom réel : Keven F Gelinas" data-en="Real name: Keven F Gelinas">Nom réel : Keven F Gelinas</p>
+<ul>
+<li><span data-fr="Album Zone du Gourou (20 titres) le ven. 4 déc. 2026, produit par Steve Pronovost" data-en="Album Zone du Gourou (20 tracks) on Fri., Dec. 4, 2026, produced by Steve Pronovost">Album Zone du Gourou (20 titres) le ven. 4 déc. 2026, produit par Steve Pronovost</span></li>
+<li>Hip-Hop/Rap — <span data-fr="sans contenu explicite" data-en="no explicit content">sans contenu explicite</span></li>
+<li><span data-fr="La promotion commence après la sortie." data-en="Promotion starts after the release.">La promotion commence après la sortie.</span></li>
+<li><span data-fr="Pas encore sur Spotify." data-en="Not on Spotify yet.">Pas encore sur Spotify.</span></li>
+<li><span data-live="listeners:el-padre" data-fr="Auditeurs mensuels non publiés" data-en="Monthly listeners not published">Auditeurs mensuels non publiés</span></li>
+</ul>
+</article>
+<article class="card artist">
+<img class="cover" src="assets/king-cognac-cover-640.jpg" alt="King Cognac Bear — King Cognac">
+<h3>King Cognac Bear</h3>
+<p class="role">Spotify</p>
+<ul>
+<li><span data-live="listeners:king-cognac-bear" data-fr="1 auditeur mensuel sur Spotify (nov. 2026)" data-en="1 monthly listener on Spotify (Nov. 2026)">1 auditeur mensuel sur Spotify (nov. 2026)</span></li>
+<li><span data-fr="Single King Cognac (2:02, 31 juill. 2026)" data-en="Single King Cognac (2:02, July 31, 2026)">Single King Cognac (2:02, 31 juill. 2026)</span></li>
+<li><span data-fr="Single C'qui se passe dehors (2:35, 12 juin 2026)" data-en="Single C'qui se passe dehors (2:35, June 12, 2026)">Single C'qui se passe dehors (2:35, 12 juin 2026)</span></li>
+<li>© 2026 R3R Production</li>
+</ul>
+<p class="links"><a href="https://open.spotify.com/artist/6EUCoSjqPZc2av68su32L7">Spotify</a></p>
+</article>
+</div>
+</section>
+<section id="nouveautes">
+<h2 class="sec" data-fr="Nouveautés" data-en="What's new">Nouveautés</h2>
+<div class="card">
+<ul id="news-list">
+<li><strong>30 nov. 2026</strong> — Les 6 applications Fame Software sont en ligne <a href="https://thastevefame.github.io/famesoftware/" target="_blank" rel="noopener">Voir le portail</a></li>
+<li><strong>29 nov. 2026</strong> — Single FUSION PURE de Chikas — en ligne sur Spotify <a href="https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P" target="_blank" rel="noopener">Écouter sur Spotify</a></li>
+<li><strong>29 nov. 2026</strong> — WB1 rejoint Fame Software <a href="https://thastevefame.github.io/famesoftware/" target="_blank" rel="noopener">Voir le portail</a></li>
+<li><strong>4 déc. 2026</strong> — Double sortie R3R : EP FUSION PURE (Chikas) + Zone du Gourou (El-Padré)</li>
+</ul>
+</div>
+</section>
+<section id="liens">
+<h2 class="sec" data-fr="Liens" data-en="Links">Liens</h2>
+<div class="card">
+<ul class="links-list">
+<li>Instagram — <a href="https://www.instagram.com/officialr3rproduction">@officialr3rproduction</a></li>
+<li>X — <a href="https://x.com/R3RProduction">@R3RProduction</a></li>
+<li><a href="https://thastevefame.github.io/thefamecorporation/">The Fame Corporation</a> <span class="reach" data-reach-url="https://thastevefame.github.io/thefamecorporation/"><span class="reach-text">Portail : vérification…</span></span></li>
+<li><a href="https://thastevefame.github.io/famesoftware/">Fame Software</a> <span class="reach" data-reach-url="https://thastevefame.github.io/famesoftware/"><span class="reach-text">Portail : vérification…</span></span></li>
+</ul>
+</div>
+</section>
+<section class="share">
+<p class="kicker" data-fr="Partager le portail" data-en="Share the portal">Partager le portail</p>
+<div class="share-buttons">
+<a class="share-btn" id="share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fthastevefame.github.io%2Fr3rproduction%2F&amp;text=R3R%20Production%20%E2%80%94%205%20artistes.%20Un%20seul%20label." target="_blank" rel="noopener">X</a>
+<a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fthastevefame.github.io%2Fr3rproduction%2F" target="_blank" rel="noopener">Facebook</a>
+<button class="share-btn copy" id="copy-link" onclick="copyLink()" data-fr="Copier le lien" data-en="Copy link">Copier le lien</button>
+</div>
+</section>
+</main>
+</div>
+<footer>
+<img src="assets/1611_20_caac.jpg" alt="Logo officiel R3R Production">
+<p>© 2026 R3R Production — The Fame Corporation</p>
+<p><span data-fr="Siège social :" data-en="Head office:">Siège social :</span> 734 rue de Tonnancour, Trois-Rivières, Québec, Canada G9A 4P6</p>
+<p id="last-updated" data-live="updated" data-fr="Dernière mise à jour : 30 nov. 2026 — données vérifiées le 30 nov. 2026" data-en="Last updated: Nov 30, 2026 — data verified Nov 30, 2026">Dernière mise à jour : 30 nov. 2026</p>
+</footer>
+<button id="omega-chat-btn" aria-label="Ouvrir le chat OMEGA AI">Ω</button>
+<div id="omega-chat" hidden>
+<div class="chat-head"><span>OMEGA AI</span><span id="omega-chat-mode" class="chat-mode">…</span><button id="omega-chat-close" aria-label="Fermer le chat">×</button></div>
+<div id="omega-chat-log"></div>
+<div class="chat-suggest">
+<button type="button" data-suggest data-fr="Quand sort l'EP de Chikas ?" data-en="When is Chikas' EP out?">Quand sort l'EP de Chikas ?</button>
+<button type="button" data-suggest data-fr="Qui est El-Padré de la Cornus ?" data-en="Who is El-Padré de la Cornus?">Qui est El-Padré de la Cornus ?</button>
+<button type="button" data-suggest data-fr="Où écouter King Cognac Bear ?" data-en="Where can I listen to King Cognac Bear?">Où écouter King Cognac Bear ?</button>
+<button type="button" data-suggest data-fr="Quelles sont les dernières nouvelles de Chikas ?" data-en="What is the latest news about Chikas?">Quelles sont les dernières nouvelles de Chikas ?</button>
+</div>
+<form id="omega-chat-form"><input id="omega-chat-input" type="text" placeholder="Posez votre question…" autocomplete="off"><button type="submit" data-fr="Envoyer" data-en="Send">Envoyer</button></form>
+</div>
+<script>
+function setLang(l){document.querySelectorAll('[data-fr]').forEach(function(e){e.textContent=e.dataset[l];});document.documentElement.lang=(l==='fr')?'fr-CA':'en';document.getElementById('btn-fr').classList.toggle('active',l==='fr');document.getElementById('btn-en').classList.toggle('active',l==='en');var shareText=l==='fr'?'R3R Production — 5 artistes. Un seul label.':'R3R Production — 5 artists. One label.';var portalUrl='https://thastevefame.github.io/r3rproduction/';document.getElementById('share-x').href='https://twitter.com/intent/tweet?url='+encodeURIComponent(portalUrl)+'&text='+encodeURIComponent(shareText);}
+function copyLink(){var url='https://thastevefame.github.io/r3rproduction/';var btn=document.getElementById('copy-link');var done=document.documentElement.lang==='en'?'Link copied!':'Lien copié !';function ok(){btn.textContent=done;setTimeout(function(){btn.textContent=document.documentElement.lang==='en'?'Copy link':'Copier le lien';},2000);}function fallback(){var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(ok,fallback);}else{fallback();}}
+</script>
+<script src="assets/omega-live.js"></script>
+</body>
+</html>
