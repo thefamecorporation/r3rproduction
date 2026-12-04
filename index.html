@@ -389,7 +389,7 @@ footer p{margin:10px 0}
 </ul>
 </div>
 <!-- Bloc R3R — artiste STEVE FAME : téléchargements MP3.
-     Généré par script depuis catalogue.json (même dossier) — ne pas éditer à la main.
+     Listes MP3 chargées à la demande depuis assets/r3r-mp3-*.json (R34/R35) — l'ancien fichier de génération n'existe plus (404), ne pas le régénérer.
      Contenu : 27 albums complets (65 titres) + 439 singles = 504 titres QQ ;
      MP3 : 268 disponibles (239 manifeste + 33 Audiomack/SoundCloud − 4 retirés, audio faux), 1 en cours, 235 manquants.
      Prix : chanson 0,50 $ CA ; album 1 titre 0,50 $ CA, 2–5 titres 1,79 $ CA, 6+ titres 4,20 $ CA ;
@@ -753,6 +753,7 @@ document.addEventListener('click',function(e){
 });
 })();
 </script>
+<script> /* R3R — Auto-Updates R35 (bloquant n°9) : charger la liste MP3 de Steve Fame au chargement, la section Téléchargement ne doit plus être vide sans clic. */ (function(){function auto(){var b=document.querySelector('.r3r-mp3-toggle[data-r3r-target="r3r-mp3-steve-fame"]');if(b)b.click();}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',auto);}else{auto();}})(); </script>
 <section data-nav-section="videos" id="videos">
 <h2 class="sec" data-fr="Vidéos — les titres sortis du label" data-en="Videos — the label's released titles">Vidéos — les titres sortis du label</h2>
 <div class="card">
