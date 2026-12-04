@@ -424,7 +424,7 @@ footer p{margin:10px 0}
 <!-- Catalogue : 2 albums (Fame, 8 titres, 2026-03-27 ; Le Blues d'la Métropole, 3 titres, 2026-03-20) -->
 <!-- + 2 singles (Move Bitch (Remix), Smells like teen Spirit (Remix)) — Spotify, vérifié 2026-12-03. -->
 <!-- MP3 masterisés (loudnorm -14 LUFS, TP <= -1 dB, 192 kbps) sur R2 bucket fame-downloads, -->
-<!-- clés r3r/fame-style/<slug>.mp3, URLs r2.dev vérifiées 200/206. 13/13 produits, 0 manquant. -->
+<!-- clés r3r/fame-style/<slug>.mp3, URLs Worker /mp3/r3r/… vérifiées 200/206. 13/13 produits, 0 manquant. -->
 <!-- Prix identiques au portail Steve Fame. PayPal NON branché : -->
 <!-- les boutons affichent « Paiement bientôt disponible », SANS lien direct vers le MP3 -->
 <!-- (l'URL est en data-mp3 pour le futur flux de paiement). -->
@@ -454,8 +454,8 @@ footer p{margin:10px 0}
      (vérification minuit 4 déc. 00:00, second contrôle 08:00 EST). Tracklist complète inconnue :
      seul « Loin de ton Ombre » est déjà annoncé sur le portail en ligne — rien d'autre inventé.
      Paiement PayPal NON branché : les boutons affichent « Paiement bientôt disponible ».
-     URL MP3 = r2.dev : le Worker fame-server (/mp3/<mid>) refuse les clés avec « / »
-     (400 invalid_mp3_id vérifié) et ne sert que les clés plates. -->
+     URL MP3 = route Worker /mp3/r3r/… (v1.3.26 sert les clés à sous-dossier ;
+     le 400 invalid_mp3_id sur les clés avec « / » est levé). -->
 <section class="artist-block" id="chikas">
   <h2>Chikas</h2>
   <p data-fr="Artiste R3R Production — MP3 remasterisés, une seule ligne par chanson."
@@ -543,7 +543,7 @@ footer p{margin:10px 0}
 <!-- Bloc artiste KING COGNAC BEAR — Portail R3R Production -->
 <!-- Catalogue : 2 singles, aucun album (Spotify, vérifié 2026-12-03). -->
 <!-- MP3 masterisés (loudnorm -14 LUFS, 192 kbps) sur R2 bucket fame-downloads, -->
-<!-- clés r3r/king-cognac-bear/<slug>.mp3, URLs r2.dev vérifiées 200/206. -->
+<!-- clés r3r/king-cognac-bear/<slug>.mp3, URLs Worker /mp3/r3r/… vérifiées 200/206. -->
 <!-- Prix identiques au portail Steve Fame. PayPal NON branché : -->
 <!-- les boutons affichent « Paiement bientôt disponible ». -->
 <section class="r3r-artist" id="artist-king-cognac-bear" data-artist="king-cognac-bear">
@@ -570,7 +570,7 @@ footer p{margin:10px 0}
 <!-- Bloc artiste F.T.N. — Portail R3R Production -->
 <!-- Catalogue : 40 singles, aucun album (chaîne @officialftn, vérifié 2026-12-03). -->
 <!-- MP3 masterisés (loudnorm -14 LUFS, TP <= -1 dB, 192 kbps) sur R2 bucket fame-downloads, -->
-<!-- clés r3r/ftn/<slug>.mp3, URLs r2.dev vérifiées 200/206. -->
+<!-- clés r3r/ftn/<slug>.mp3, URLs Worker /mp3/r3r/… vérifiées 200/206. -->
 <!-- Prix identiques au portail Steve Fame. PayPal NON branché : -->
 <!-- les boutons affichent « Paiement bientôt disponible ». -->
 <!-- 2 MP3 manquants (vidéos restreintes par âge) : écoute seule, sans bouton. -->
