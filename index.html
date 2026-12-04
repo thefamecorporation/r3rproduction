@@ -17,6 +17,8 @@
 <meta name="twitter:description" content="R3R Production — 6 artistes. Un seul label.">
 <meta name="twitter:image" content="https://thefamecorporation.github.io/r3rproduction/assets/og-r3rproduction.jpg">
 <style>
+.skip-link{position:absolute;top:0;left:0;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;z-index:100}
+.skip-link:focus{width:auto;height:auto;margin:0;padding:10px 16px;overflow:visible;clip:auto;clip-path:none;background:#c00000;color:#fff;font-weight:bold}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6;overflow-x:hidden}
@@ -154,6 +156,7 @@ footer p{margin:10px 0}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#contenu" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
 <!-- Navigation par sections : bouton menu + panneau latéral (ajout 2026-12-03) -->
 <button type="button" id="fsnav-btn" class="fsnav-btn" aria-expanded="false" aria-controls="fsnav-panel"><span class="fsnav-bars" aria-hidden="true"><i></i><i></i><i></i></span><span data-fr="Menu" data-en="Menu">Menu</span></button>
 <nav id="fsnav-panel" class="fsnav-panel" aria-label="Sections du site"><div class="fsnav-title" data-fr="Sections" data-en="Sections">Sections</div><ul>
@@ -202,7 +205,7 @@ footer p{margin:10px 0}
 <a href="#liens" data-fr="Liens" data-en="Links">Liens</a>
 <a href="#portails" data-fr="Nos portails" data-en="Our portals">Nos portails</a>
 </nav>
-<main>
+<main id="contenu">
 <div class="hero">
 <p class="kicker">R3R Production</p>
 <h2 data-fr="6 artistes. Un seul label." data-en="6 artists. One label.">6 artistes. Un seul label.</h2>
@@ -415,7 +418,7 @@ footer p{margin:10px 0}
 <div class="r3r-mp3-lazy">
 <button type="button" class="r3r-mp3-toggle" data-r3r-mp3="assets/r3r-mp3-steve-fame.json" data-r3r-target="r3r-mp3-steve-fame" aria-expanded="false" aria-controls="r3r-mp3-steve-fame"><span class="r3r-toggle-closed" data-fr="Afficher les 504 titres (268 MP3)" data-en="Show the 504 tracks (268 MP3s)">Afficher les 504 titres (268 MP3)</span><span class="r3r-toggle-open" data-fr="Masquer les titres" data-en="Hide the tracks" hidden>Masquer les titres</span></button>
 <div class="r3r-mp3-content" id="r3r-mp3-steve-fame" hidden></div>
-<noscript><p data-fr="Activez JavaScript pour afficher les MP3 de cet artiste." data-en="Enable JavaScript to show this artist’s MP3s.">Activez JavaScript pour afficher les MP3 de cet artiste.</p></noscript>
+<noscript><ol class="sf-tracks"><li class="sf-track" data-mid="002OzS1v3vT0u9"><input type="checkbox" class="sf-sel" data-mid="002OzS1v3vT0u9" data-titre="WU IZ IT !?!" aria-label="Sélectionner WU IZ IT !?!"><span class="sf-title">WU IZ IT !?!</span> <span class="sf-dur">1:35</span> <a class="sf-listen" href="https://www.youtube.com/watch?v=NnRSJAy-yMU" target="_blank" rel="noopener" data-fr="Écouter (YouTube)" data-en="Listen (YouTube)">Écouter (YouTube)</a> <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/002OzS1v3vT0u9.mp3" aria-pressed="false" data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</button> <button type="button" class="sf-dl" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/002OzS1v3vT0u9.mp3" data-mid="002OzS1v3vT0u9" data-fr="Télécharger — 0,50 $ CA" data-en="Download — $0.50 CAD">Télécharger — 0,50 $ CA</button></li><li class="sf-track" data-mid="002HSc0W3kvAzr"><input type="checkbox" class="sf-sel" data-mid="002HSc0W3kvAzr" data-titre="Be in Tha Ring (Cut Up Your Head)" aria-label="Sélectionner Be in Tha Ring (Cut Up Your Head)"><span class="sf-title">Be in Tha Ring (Cut Up Your Head)</span> <span class="sf-dur">2:50</span> <a class="sf-listen" href="https://www.youtube.com/watch?v=8y4t_luTlrw" target="_blank" rel="noopener" data-fr="Écouter (YouTube)" data-en="Listen (YouTube)">Écouter (YouTube)</a> <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/002HSc0W3kvAzr.mp3" aria-pressed="false" data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</button> <button type="button" class="sf-dl" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/002HSc0W3kvAzr.mp3" data-mid="002HSc0W3kvAzr" data-fr="Télécharger — 0,50 $ CA" data-en="Download — $0.50 CAD">Télécharger — 0,50 $ CA</button></li><li class="sf-track" data-mid="004UiuwB1ABGjn"><input type="checkbox" class="sf-sel" data-mid="004UiuwB1ABGjn" data-titre="I Like It Raw" aria-label="Sélectionner I Like It Raw"><span class="sf-title">I Like It Raw</span> <span class="sf-dur">3:45</span> <a class="sf-listen" href="https://www.youtube.com/watch?v=P-sx2QHWqNw" target="_blank" rel="noopener" data-fr="Écouter (YouTube)" data-en="Listen (YouTube)">Écouter (YouTube)</a> <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/004UiuwB1ABGjn.mp3" aria-pressed="false" data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</button> <button type="button" class="sf-dl" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/004UiuwB1ABGjn.mp3" data-mid="004UiuwB1ABGjn" data-fr="Télécharger — 0,50 $ CA" data-en="Download — $0.50 CAD">Télécharger — 0,50 $ CA</button></li><li class="sf-track" data-mid="000yg5Ua08Dge5"><input type="checkbox" class="sf-sel" data-mid="000yg5Ua08Dge5" data-titre="Ultimate Victory G" aria-label="Sélectionner Ultimate Victory G"><span class="sf-title">Ultimate Victory G</span> <span class="sf-dur">2:02</span> <a class="sf-listen" href="https://www.youtube.com/watch?v=u6iiH0KtH3s" target="_blank" rel="noopener" data-fr="Écouter (YouTube)" data-en="Listen (YouTube)">Écouter (YouTube)</a> <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/000yg5Ua08Dge5.mp3" aria-pressed="false" data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</button> <button type="button" class="sf-dl" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/000yg5Ua08Dge5.mp3" data-mid="000yg5Ua08Dge5" data-fr="Télécharger — 0,50 $ CA" data-en="Download — $0.50 CAD">Télécharger — 0,50 $ CA</button></li><li class="sf-track" data-mid="002hPTUO22mYse"><input type="checkbox" class="sf-sel" data-mid="002hPTUO22mYse" data-titre="Where tha Microphone At !?!" aria-label="Sélectionner Where tha Microphone At !?!"><span class="sf-title">Where tha Microphone At !?!</span> <span class="sf-dur">2:16</span> <a class="sf-listen" href="https://www.youtube.com/watch?v=ulrtzXAdTYA" target="_blank" rel="noopener" data-fr="Écouter (YouTube)" data-en="Listen (YouTube)">Écouter (YouTube)</a> <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/002hPTUO22mYse.mp3" aria-pressed="false" data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</button> <button type="button" class="sf-dl" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/002hPTUO22mYse.mp3" data-mid="002hPTUO22mYse" data-fr="Télécharger — 0,50 $ CA" data-en="Download — $0.50 CAD">Télécharger — 0,50 $ CA</button></li></ol><p data-fr="Aperçu sans JavaScript : les 5 premiers titres — activez JavaScript pour écouter, télécharger et voir la liste complète." data-en="Preview without JavaScript: the first 5 tracks — enable JavaScript to listen, download and see the full list.">Aperçu sans JavaScript : les 5 premiers titres — activez JavaScript pour écouter, télécharger et voir la liste complète.</p></noscript>
 </div><script>
 (function(){var b=document.getElementById('mp3-steve-fame');if(!b)return;var isEn=function(){return document.documentElement.lang==='en';};var msg=document.getElementById('sf-r3r-msg');var paySoon=function(n){msg.textContent=isEn()?('Payment coming soon — '+n+' track'+(n>1?'s':'')+' at the listed price, on its way'):('Paiement bientôt disponible — '+n+' titre'+(n>1?'s':'')+' au prix affiché, ça arrive');};b.addEventListener('click',function(e){var t=e.target.closest('.sf-dl,.sf-album-dl');if(t){paySoon(1);}});var boxes=Array.prototype.slice.call(b.querySelectorAll('.sf-sel'));var cEl=document.getElementById('sf-r3r-count'),b5=document.getElementById('sf-r3r-bundle5'),b25=document.getElementById('sf-r3r-bundle25');var refresh=function(){var n=boxes.filter(function(x){return x.checked;}).length;cEl.textContent=isEn()?(n+' / 25 selected'):(n+' / 25 sélectionnées');b5.disabled=n!==5;b25.disabled=n!==25;boxes.forEach(function(x){x.disabled=!x.checked&&n>=25;});};boxes.forEach(function(x){x.addEventListener('change',refresh);});b5.addEventListener('click',function(){paySoon(5);});b25.addEventListener('click',function(){paySoon(25);});refresh();})();
 </script>
@@ -443,7 +446,67 @@ footer p{margin:10px 0}
   <div class="r3r-mp3-lazy">
 <button type="button" class="r3r-mp3-toggle" data-r3r-mp3="assets/r3r-mp3-fame-style.json" data-r3r-target="r3r-mp3-fame-style" aria-expanded="false" aria-controls="r3r-mp3-fame-style"><span class="r3r-toggle-closed" data-fr="Afficher les 13 titres — Fame Style (13 MP3)" data-en="Show the 13 tracks — Fame Style (13 MP3s)">Afficher les 13 titres — Fame Style (13 MP3)</span><span class="r3r-toggle-open" data-fr="Masquer les titres — Fame Style" data-en="Hide the tracks — Fame Style" hidden>Masquer les titres — Fame Style</span></button>
 <div class="r3r-mp3-content" id="r3r-mp3-fame-style" hidden></div>
-<noscript><p data-fr="Activez JavaScript pour afficher les MP3 de cet artiste." data-en="Enable JavaScript to show this artist’s MP3s.">Activez JavaScript pour afficher les MP3 de cet artiste.</p></noscript>
+<noscript><ul class="r3r-tracklist"><li class="r3r-track" data-slug="faith">
+      <span class="r3r-track-title">Faith</span>
+      <span class="r3r-track-duration">2:21</span> <span class="r3r-track-explicit" title="Explicite / Explicit">[E]</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=TMmBM9DWDuE" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/track/3salfb4tX36CMLwapm484r" target="_blank" rel="noopener">Spotify</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/faith.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/faith.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger — 0,50 $ CA" data-en="Download — CA $0.50">Télécharger — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="wild-world">
+      <span class="r3r-track-title">Wild World</span>
+      <span class="r3r-track-duration">3:23</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=w_1Qt4TAU20" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/track/4UdZs8VLaFbRAGmr43MSOE" target="_blank" rel="noopener">Spotify</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/wild-world.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/wild-world.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger — 0,50 $ CA" data-en="Download — CA $0.50">Télécharger — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="wonderwall">
+      <span class="r3r-track-title">Wonderwall</span>
+      <span class="r3r-track-duration">4:20</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=4qPj3zOzOUQ" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/track/3E8XwiMbRMsR8p8WHl53sQ" target="_blank" rel="noopener">Spotify</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/wonderwall.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/wonderwall.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger — 0,50 $ CA" data-en="Download — CA $0.50">Télécharger — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="fly">
+      <span class="r3r-track-title">Fly</span>
+      <span class="r3r-track-duration">4:08</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=Lqq7pw0XhLo" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/track/41g1qCbwC6WTu0NIdz0ZMF" target="_blank" rel="noopener">Spotify</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/fly.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/fly.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger — 0,50 $ CA" data-en="Download — CA $0.50">Télécharger — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="lithium">
+      <span class="r3r-track-title">Lithium</span>
+      <span class="r3r-track-duration">4:13</span> <span class="r3r-track-explicit" title="Explicite / Explicit">[E]</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=UZV1uf0QVNo" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/track/1W7KnBWg8ua7DX8o7wYLGl" target="_blank" rel="noopener">Spotify</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/lithium.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/fame-style/lithium.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger — 0,50 $ CA" data-en="Download — CA $0.50">Télécharger — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li></ul><p data-fr="Aperçu sans JavaScript : les 5 premiers titres — activez JavaScript pour écouter, télécharger et voir la liste complète." data-en="Preview without JavaScript: the first 5 tracks — enable JavaScript to listen, download and see the full list.">Aperçu sans JavaScript : les 5 premiers titres — activez JavaScript pour écouter, télécharger et voir la liste complète.</p></noscript>
 </div><p class="r3r-pricing-note">
     <span data-fr="Tarifs : chanson seule 0,50 $ CA · album 2–5 titres 1,79 $ CA · album 6+ titres 4,20 $ CA · forfait 5 chansons 1,79 $ CA · forfait 25 chansons 7,90 $ CA." data-en="Prices: single song CA $0.50 · 2–5 track album CA $1.79 · 6+ track album CA $4.20 · 5-song pack CA $1.79 · 25-song pack CA $7.90.">Tarifs : chanson seule 0,50 $ CA · album 2–5 titres 1,79 $ CA · album 6+ titres 4,20 $ CA · forfait 5 chansons 1,79 $ CA · forfait 25 chansons 7,90 $ CA.</span>
   </p>
@@ -475,7 +538,20 @@ footer p{margin:10px 0}
   <div class="r3r-mp3-lazy">
 <button type="button" class="r3r-mp3-toggle" data-r3r-mp3="assets/r3r-mp3-chikas.json" data-r3r-target="r3r-mp3-chikas" aria-expanded="false" aria-controls="r3r-mp3-chikas"><span class="r3r-toggle-closed" data-fr="Afficher le single — Chikas (1 MP3)" data-en="Show the single — Chikas (1 MP3)">Afficher le single — Chikas (1 MP3)</span><span class="r3r-toggle-open" data-fr="Masquer le single — Chikas" data-en="Hide the single — Chikas" hidden>Masquer le single — Chikas</span></button>
 <div class="r3r-mp3-content" id="r3r-mp3-chikas" hidden></div>
-<noscript><p data-fr="Activez JavaScript pour afficher les MP3 de cet artiste." data-en="Enable JavaScript to show this artist’s MP3s.">Activez JavaScript pour afficher les MP3 de cet artiste.</p></noscript>
+<noscript><article class="album-card" id="chikas-singles">
+    <h3 data-fr="Singles" data-en="Singles">Singles</h3>
+    <ol class="tracks">
+      <li>Fusion Pure <span class="track-meta">(2:29 — 29 nov. 2026)</span>
+        <span class="track-links">
+          <a class="track-listen" href="https://www.youtube.com/watch?v=rRGHAoPCdFQ" target="_blank" rel="noopener"
+             data-fr="Écouter — YouTube" data-en="Listen — YouTube">Écouter — YouTube</a> ·
+          <a class="track-listen" href="https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P" target="_blank" rel="noopener"
+             data-fr="Écouter — Spotify" data-en="Listen — Spotify">Écouter — Spotify</a> ·
+          <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3" aria-pressed="false" data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</button> <button type="button" class="track-dl" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/chikas/fusion-pure.mp3" data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — $0.50 CAD">Télécharger MP3 — 0,50 $ CA</button>
+        </span>
+      </li>
+    </ol>
+  </article><p data-fr="Aperçu sans JavaScript : le single — activez JavaScript pour écouter, télécharger et voir la liste complète." data-en="Preview without JavaScript: the single — enable JavaScript to listen, download and see the full list.">Aperçu sans JavaScript : le single — activez JavaScript pour écouter, télécharger et voir la liste complète.</p></noscript>
 </div>
 
   <p class="mp3-note" data-fr="Prix MP3 : chanson seule 0,50 $ CA ; album 1 titre 0,50 $ CA ; 2–5 titres 1,79 $ CA ; 6+ titres 4,20 $ CA ; forfait 5 chansons 1,79 $ CA ; forfait 25 chansons 7,90 $ CA. Paiement (PayPal) non branché : les boutons affichent « Paiement bientôt disponible »."
@@ -560,7 +636,33 @@ footer p{margin:10px 0}
   <div class="r3r-mp3-lazy">
 <button type="button" class="r3r-mp3-toggle" data-r3r-mp3="assets/r3r-mp3-king-cognac-bear.json" data-r3r-target="r3r-mp3-king-cognac-bear" aria-expanded="false" aria-controls="r3r-mp3-king-cognac-bear"><span class="r3r-toggle-closed" data-fr="Afficher les 2 titres — King Cognac Bear (2 MP3)" data-en="Show the 2 tracks — King Cognac Bear (2 MP3s)">Afficher les 2 titres — King Cognac Bear (2 MP3)</span><span class="r3r-toggle-open" data-fr="Masquer les titres — King Cognac Bear" data-en="Hide the tracks — King Cognac Bear" hidden>Masquer les titres — King Cognac Bear</span></button>
 <div class="r3r-mp3-content" id="r3r-mp3-king-cognac-bear" hidden></div>
-<noscript><p data-fr="Activez JavaScript pour afficher les MP3 de cet artiste." data-en="Enable JavaScript to show this artist’s MP3s.">Activez JavaScript pour afficher les MP3 de cet artiste.</p></noscript>
+<noscript><ul class="r3r-tracklist"><li class="r3r-track" data-slug="king-cognac">
+      <span class="r3r-track-title">King Cognac</span>
+      <span class="r3r-track-duration">2:02</span>
+      <span class="r3r-track-explicit" title="Explicite / Explicit">[E]</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=CwpVVIlQkj4" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/track/2bhk5LP8y7UBShVYPjiNDr" target="_blank" rel="noopener">Spotify</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/king-cognac-bear/king-cognac.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/king-cognac-bear/king-cognac.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50">Télécharger MP3 — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="c-qui-se-passe-dehors">
+      <span class="r3r-track-title">C'qui se passe dehors</span>
+      <span class="r3r-track-duration">2:36</span>
+      <span class="r3r-track-explicit" title="Explicite / Explicit">[E]</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=mOWoi1rg6GQ" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/track/6C8dNn4ohS0r2RZTShPiVA" target="_blank" rel="noopener">Spotify</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/king-cognac-bear/c-qui-se-passe-dehors.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/king-cognac-bear/c-qui-se-passe-dehors.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50">Télécharger MP3 — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li></ul><p data-fr="Aperçu sans JavaScript : les 2 titres — activez JavaScript pour écouter, télécharger et voir la liste complète." data-en="Preview without JavaScript: the 2 tracks — enable JavaScript to listen, download and see the full list.">Aperçu sans JavaScript : les 2 titres — activez JavaScript pour écouter, télécharger et voir la liste complète.</p></noscript>
 </div>
 
   <p class="r3r-pricing-note">
@@ -590,7 +692,67 @@ footer p{margin:10px 0}
   <div class="r3r-mp3-lazy">
 <button type="button" class="r3r-mp3-toggle" data-r3r-mp3="assets/r3r-mp3-ftn.json" data-r3r-target="r3r-mp3-ftn" aria-expanded="false" aria-controls="r3r-mp3-ftn"><span class="r3r-toggle-closed" data-fr="Afficher les 40 titres — F.T.N. (38 MP3)" data-en="Show the 40 tracks — F.T.N. (38 MP3s)">Afficher les 40 titres — F.T.N. (38 MP3)</span><span class="r3r-toggle-open" data-fr="Masquer les titres — F.T.N." data-en="Hide the tracks — F.T.N." hidden>Masquer les titres — F.T.N.</span></button>
 <div class="r3r-mp3-content" id="r3r-mp3-ftn" hidden></div>
-<noscript><p data-fr="Activez JavaScript pour afficher les MP3 de cet artiste." data-en="Enable JavaScript to show this artist’s MP3s.">Activez JavaScript pour afficher les MP3 de cet artiste.</p></noscript>
+<noscript><ul class="r3r-tracklist"><li class="r3r-track" data-slug="fly-by-fame">
+      <span class="r3r-track-title">Fly by Fame</span>
+      <span class="r3r-track-duration">4:09</span>
+      <span class="r3r-track-date">2022-07-04</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=Lqq7pw0XhLo" target="_blank" rel="noopener">YouTube</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/fly-by-fame.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/fly-by-fame.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50">Télécharger MP3 — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="smashing-pumpkins-by-fame">
+      <span class="r3r-track-title">Smashing Pumpkins by Fame</span>
+      <span class="r3r-track-duration">4:19</span>
+      <span class="r3r-track-date">2022-07-04</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=iTLdeykP23k" target="_blank" rel="noopener">YouTube</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/smashing-pumpkins-by-fame.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/smashing-pumpkins-by-fame.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50">Télécharger MP3 — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="breed-nirvana-fame">
+      <span class="r3r-track-title">Breed Nirvana &amp; Fame</span>
+      <span class="r3r-track-duration">3:04</span>
+      <span class="r3r-track-date">2022-09-21</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=VEFcqLVkyzY" target="_blank" rel="noopener">YouTube</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/breed-nirvana-fame.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/breed-nirvana-fame.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50">Télécharger MP3 — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="lithium-nirvana-fame">
+      <span class="r3r-track-title">Lithium Nirvana &amp; Fame</span>
+      <span class="r3r-track-duration">4:13</span>
+      <span class="r3r-track-date">2022-09-21</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=U20OgHXSorA" target="_blank" rel="noopener">YouTube</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/lithium-nirvana-fame.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/lithium-nirvana-fame.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50">Télécharger MP3 — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li><li class="r3r-track" data-slug="smells-like-teen-spirits-nirvana-fame">
+      <span class="r3r-track-title">Smells like teen Spirits Nirvana &amp; Fame</span>
+      <span class="r3r-track-duration">4:58</span>
+      <span class="r3r-track-date">2022-09-21</span>
+      <span class="r3r-track-listen">
+        <span data-fr="Écouter :" data-en="Listen:">Écouter :</span>
+        <a href="https://www.youtube.com/watch?v=gNodlf7lCXw" target="_blank" rel="noopener">YouTube</a>
+      </span>
+      <button type="button" class="r3r-listen-mp3" data-listen="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/smells-like-teen-spirits-nirvana-fame.mp3" aria-pressed="false"><span data-fr="▶ Écouter le MP3" data-en="▶ Listen to the MP3">▶ Écouter le MP3</span></button> <button type="button" class="r3r-download-btn" data-mp3="https://fame-server.thastevefame.workers.dev/mp3/r3r/ftn/smells-like-teen-spirits-nirvana-fame.mp3" data-price-ca="0.50">
+        <span data-fr="Télécharger MP3 — 0,50 $ CA" data-en="Download MP3 — CA $0.50">Télécharger MP3 — 0,50 $ CA</span>
+      </button>
+      <span class="r3r-payment-note" data-fr="Paiement bientôt disponible" data-en="Payment coming soon">Paiement bientôt disponible</span>
+    </li></ul><p data-fr="Aperçu sans JavaScript : les 5 premiers titres — activez JavaScript pour écouter, télécharger et voir la liste complète." data-en="Preview without JavaScript: the first 5 tracks — enable JavaScript to listen, download and see the full list.">Aperçu sans JavaScript : les 5 premiers titres — activez JavaScript pour écouter, télécharger et voir la liste complète.</p></noscript>
 </div>
 
   <p class="r3r-pricing-note">
@@ -759,7 +921,7 @@ document.addEventListener('click',function(e){
 <div class="card">
 <p data-fr="La boîte vidéo tourne en boucle et ne joue que les titres sortis des artistes de R3R Production : vidéos en français quand la page est en français, vidéos en anglais quand elle est en anglais. Clique sur la vidéo pour activer le son." data-en="The video box loops and plays only released titles by R3R Production artists: French videos when the page is in French, English videos when it is in English. Click the video to turn sound on.">La boîte vidéo tourne en boucle et ne joue que les titres sortis des artistes de R3R Production : vidéos en français quand la page est en français, vidéos en anglais quand elle est en anglais. Clique sur la vidéo pour activer le son.</p>
 <p><span data-fr="Chaînes YouTube :" data-en="YouTube channels:">Chaînes YouTube :</span> <a href="https://www.youtube.com/channel/UC2XqR6YxKHZemgqZFI-bONA" target="_blank" rel="noopener">Steve Fame</a> · <a href="https://www.youtube.com/channel/UCt_PkJT_4ea8aY368Jm0Vnw" target="_blank" rel="noopener">Fame Style</a> · <a href="https://www.youtube.com/channel/UCVOhSnVm5p9A3RJ3506WRjQ" target="_blank" rel="noopener">Chikas</a> · <a href="https://www.youtube.com/channel/UCeaqVoUiTDbSrwcOnagZ5Dw" target="_blank" rel="noopener">King Cognac Bear</a> · <a href="https://youtube.com/@officialftn" target="_blank" rel="noopener">F.T.N.</a><br><span data-fr="El-Padré de la Cornus : aucune vidéo de titre sorti sur YouTube pour l'instant — son album Zone du Gourou sort le 4 déc. 2026." data-en="El-Padré de la Cornus: no released-title video on YouTube yet — his album Zone du Gourou is out Dec. 4, 2026.">El-Padré de la Cornus : aucune vidéo de titre sorti sur YouTube pour l'instant — son album Zone du Gourou sort le 4 déc. 2026.</span></p>
-<div id="video-box-fr" style="max-width:860px;margin:0 auto 24px" class="sound-wrap"><button class="sound-toggle" data-sound-for="video-frame-fr" data-fr-off="Son : coupé" data-fr-on="Son : activé" data-en-off="Sound: off" data-en-on="Sound: on">Son : coupé</button><iframe id="video-frame-fr" src="https://www.youtube-nocookie.com/embed/QOiVYK8sGHg?playlist=QOiVYK8sGHg,Z5Iv3YtQA1c,Ic4ay2OJpiA,K3HeAH8mTAc,BP_lNYZ7pdY,3wXhbl2RDNs,pD82wf2phiQ,DvnTv8ZHx_U,hkROQm2ry8o,etfPDAq1Lts,CpQZdis9_6Y,nGhaU7hY7H8,rjsL4R6BfNI,psHJnv7hcPc,oRtfU2AjkB0,1pfLmTKpc9A,7DDIomamVS0,WC6DprYg51A,sU433PboRxM,hDITcNoyB0U,aBeYB1DFqhc,Jp-y-GYGu8A,oM867BINd1Y,rAreAM1yS68,2yPHJy_XOfs,gaaymwHLHwI,hCtM4JW902I,Xp_N0xga-2w,3zrgYsIwZ3g,mOWoi1rg6GQ,UPbSglbkjNk,UtFq6m-xc9s,rEe6V7lknM4,PWed1VhBB3Y,WztcAWBK0zA,Fsk-TThmTH8,e0-xlsoaz6o,ifzz1ZsNDP0,HPjujTfs6wE,RjS7rF7KtvQ,gZOOsPrUBWE,dv3JFpkhr58,tzVOtHXyT0g,rRGHAoPCdFQ,CwpVVIlQkj4,UKnQDfW-aTo,R2wgDpTddnk&loop=1&autoplay=1&mute=1&rel=0&enablejsapi=1" title="Boîte vidéo R3R Production — titres sortis en français" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0" data-yt-sound></iframe></div>
+<div id="video-box-fr" style="max-width:860px;margin:0 auto 24px" class="sound-wrap"><button class="sound-toggle" data-sound-for="video-frame-fr" data-fr-off="Son : coupé" data-fr-on="Son : activé" data-en-off="Sound: off" data-en-on="Sound: on">Son : coupé</button><iframe id="video-frame-fr" src="https://www.youtube-nocookie.com/embed/QOiVYK8sGHg?playlist=QOiVYK8sGHg,Z5Iv3YtQA1c,Ic4ay2OJpiA,K3HeAH8mTAc,BP_lNYZ7pdY,3wXhbl2RDNs,pD82wf2phiQ,DvnTv8ZHx_U,hkROQm2ry8o,etfPDAq1Lts,CpQZdis9_6Y,nGhaU7hY7H8,rjsL4R6BfNI,psHJnv7hcPc,oRtfU2AjkB0,1pfLmTKpc9A,7DDIomamVS0,WC6DprYg51A,sU433PboRxM,hDITcNoyB0U,aBeYB1DFqhc,Jp-y-GYGu8A,oM867BINd1Y,rAreAM1yS68,2yPHJy_XOfs,gaaymwHLHwI,hCtM4JW902I,Xp_N0xga-2w,3zrgYsIwZ3g,mOWoi1rg6GQ,UPbSglbkjNk,UtFq6m-xc9s,rEe6V7lknM4,PWed1VhBB3Y,WztcAWBK0zA,Fsk-TThmTH8,e0-xlsoaz6o,ifzz1ZsNDP0,HPjujTfs6wE,RjS7rF7KtvQ,gZOOsPrUBWE,dv3JFpkhr58,tzVOtHXyT0g,rRGHAoPCdFQ,CwpVVIlQkj4,UKnQDfW-aTo,R2wgDpTddnk&loop=1&mute=1&rel=0&enablejsapi=1" title="Boîte vidéo R3R Production — titres sortis en français" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0" data-yt-sound></iframe></div>
 <div id="video-box-en" style="max-width:860px;margin:0 auto 24px;display:none" class="sound-wrap"><button class="sound-toggle" data-sound-for="video-frame-en" data-fr-off="Son : coupé" data-fr-on="Son : activé" data-en-off="Sound: off" data-en-on="Sound: on">Son : coupé</button><iframe id="video-frame-en" title="R3R Production video box — released titles in English" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0" data-yt-sound></iframe></div>
 <p style="text-align:center" data-fr="En boucle : 47 vidéos en français • 199 vidéos en anglais — titres sortis seulement (ni aperçu de Stronger, ni vidéos de la corporation)." data-en="Looping: 47 French videos • 199 English videos — released titles only (no Stronger preview, no corporation videos).">En boucle : 47 vidéos en français • 199 vidéos en anglais — titres sortis seulement (ni aperçu de Stronger, ni vidéos de la corporation).</p>
 </div>
@@ -768,6 +930,7 @@ document.addEventListener('click',function(e){
 <h2 class="sec" data-fr="Nouveautés" data-en="What's new">Nouveautés</h2>
 <div class="card">
 <ul id="news-list">
+<li><strong>3 déc. 2026</strong> — « Mon compte » : les 6 applications <a href="https://thefamecorporation.github.io/famesoftware/">Fame Software</a> proposent désormais leur espace client « Mon compte », en tête de chaque application.</li>
 <li><strong>30 nov. 2026</strong> — Les 6 applications <a href="https://thefamecorporation.github.io/famesoftware/">Fame Software</a> sont en ligne <a href="https://thefamecorporation.github.io/famesoftware/" target="_blank" rel="noopener">Voir le portail</a></li>
 <li><strong>29 nov. 2026</strong> — Single FUSION PURE de Chikas — en ligne sur Spotify <a href="https://open.spotify.com/track/6nlZNUBNwP8rFT5vLgrZ7P" target="_blank" rel="noopener">Écouter sur Spotify</a></li>
 <li><strong>29 nov. 2026</strong> — WB1 rejoint <a href="https://thefamecorporation.github.io/famesoftware/">Fame Software</a> <a href="https://thefamecorporation.github.io/famesoftware/" target="_blank" rel="noopener">Voir le portail</a></li>
@@ -925,7 +1088,7 @@ document.addEventListener('click',function(e){
 <form id="omega-chat-form"><input id="omega-chat-input" type="text" placeholder="Posez votre question…" autocomplete="off"><button type="submit" data-fr="Envoyer" data-en="Send">Envoyer</button></form>
 </div>
 <script>
-var VIDEO_FR='https://www.youtube-nocookie.com/embed/QOiVYK8sGHg?playlist=QOiVYK8sGHg,Z5Iv3YtQA1c,Ic4ay2OJpiA,K3HeAH8mTAc,BP_lNYZ7pdY,3wXhbl2RDNs,pD82wf2phiQ,DvnTv8ZHx_U,hkROQm2ry8o,etfPDAq1Lts,CpQZdis9_6Y,nGhaU7hY7H8,rjsL4R6BfNI,psHJnv7hcPc,oRtfU2AjkB0,1pfLmTKpc9A,7DDIomamVS0,WC6DprYg51A,sU433PboRxM,hDITcNoyB0U,aBeYB1DFqhc,Jp-y-GYGu8A,oM867BINd1Y,rAreAM1yS68,2yPHJy_XOfs,gaaymwHLHwI,hCtM4JW902I,Xp_N0xga-2w,3zrgYsIwZ3g,mOWoi1rg6GQ,UPbSglbkjNk,UtFq6m-xc9s,rEe6V7lknM4,PWed1VhBB3Y,WztcAWBK0zA,Fsk-TThmTH8,e0-xlsoaz6o,ifzz1ZsNDP0,HPjujTfs6wE,RjS7rF7KtvQ,gZOOsPrUBWE,dv3JFpkhr58,tzVOtHXyT0g,rRGHAoPCdFQ,CwpVVIlQkj4,UKnQDfW-aTo,R2wgDpTddnk&loop=1&autoplay=1&mute=1&rel=0&enablejsapi=1';var VIDEO_EN='https://www.youtube-nocookie.com/embed/cfn8u8vzfiI?playlist=cfn8u8vzfiI,-FZSdG8DQe0,eqsfvh3ZmGs,PanBiYNd7N4,UoegIsE2EfI,ZdJZDmCruv0,TXn5Y2rCKbA,sbTEEZbspgc,cROI1AP1Zpk,IGUEg7vzPVw,SxMo1nsqkDE,6J2y2GNM4Ks,U20OgHXSorA,TdTS7NN56yg,CAyZCcKMM1s,gNodlf7lCXw,kWrmyWgNLB8,3EOLBV41uGs,1Zwivt-XJ9c,FjNChwz0sWQ,xsvLKnTJa_c,UCPp5Pp_d2o,_rSUqIQzx1g,QtYVLR6k1Jc,sKWwj0_VJxc,hxqNpp12CyQ,-hZtdjVmipE,XBZrwpcJdpE,oR7rjlBQMhA,6hL6YSJIIdQ,UndHT7J1Ss4,fSlXhDIdwgM,NgfoJrShdpw,aRw5ZwAtqjo,6rFSRJ6tqpw,IeFeP6hN-i4,NnRSJAy-yMU,KnFnCAMek08,W-JiskP9un0,e6XQAx6Z6aI,fufRI_Fi1ak,0VhfOhK2DCU,61MOfgqmuIY,wSFLB4RMu4g,8TiXGG71StQ,SXpiRK80WYA,d4Gnz_wNkDE,8d-4wxa-1bs,Rs5BgPCsc7c,zwfJx9IFyl0,3CmGIUWkMPs,ZInqE5ayMcA,1hol2ycqr6M,TXDnB80Xgf0,j0gu88g1XfU,LiTxvcCjCbA,cjSxdMrNq8w,Kl3LZKVZLXY,rhQPCfSPXnk,9SpK772zURI,7860JVJFqWM,T40QU3Xl2q8,QLv3aAGg0hk,Gb_OZOEe7oA,GI2EZhgA9do,28__nVaV-hs,-fXvIHYb9rs,u6iiH0KtH3s,VEFcqLVkyzY,Lqq7pw0XhLo,LDZjK5lHmh8,8YcJD6R3kWc,EUKdjoQon5E,GL5ogGyLhIg,hOGmcauGmtM,fFBBbA8EZdA,8f16ZrEXTA8,loX_T58NUgw,6FIv8vysuaI,l_f12W2aHOU,RaFDnndOJk4,Rv8T5DZGetI,jAYqMViwqe0,GKvZ-vJ6E0w,gSPWLYGGqFY,mKml9vRiAKM,WUKLDtfmfLs,lTq1eXF035c,DBZU9CSbvcc,22q_wJ2OWc0,1zeVbv31JXM,SpUjlTs9a7A,Z1R2WQe7je0,PTxOjcLclBA,k5YkSjhB-A4,E9OdomRLkZA,DuJlbwf1dMQ,O5kXQxnScbs,QkR8D9zIhco,xuZt_-1Zego,kVs2FoUIlgc,4TP2zwIsa0M,Lm-fysnZSeI,GZnXuNNvJ3M,rzMlsiLo_PE,wuffRqYJjz0,IQ4MwBGgXwg,7rnwjfDAwOE,S3sqehMGsM0,fici6G9o33I,nAt-X9Dt8mk,8L42ri3-SRo,asP9zBZxbDE,tQ_PdceRU6Q,FExW6eJUxqg,Udt8yIyeQmM,FZsijTGwceE,SWJDY-PB_FQ,ErFtNLT9KBs,1N0ZNQqfEw8,Pm3U0JBv7sI,vQas6uExbaA,G8yFVrSplIw,ymDMG5mlxz8,VZap82tbb4w,-7MIGISgxLE,5KZSIbzOcac,JHPvWatkMqY,pQgzpzYIC3M,LAG9ICaSUdo,oKtv9L0UFRY,_pXq1AN7Gbs,saP0tRKzer8,LCPwcHikrFk,R7ePf6Z_pzA,R4mTMfaiCqw,YCx2siO-SEE,NliUV1ZHVZ0,SmQkKeZJHXs,ulrtzXAdTYA,6ie9VYQiZDI,AnvFQrmZdtw,1NjJs6-GC7I,_IeXKMrCgvA,NkEtNRnSjTY,x0qhQikBPHI,MDIXy6csV64,OoOE77vgdxM,x7o30SBwRiQ,EItyUN8Uisg,gLTelt9-2uA,BCnS0PSzaT0,xABveEn9zmw,cNxleFDBMuc,yw61IT2Nd8c,FZ61bUA7rOs,7e7fE1F5D9E,9ACtdU3LUKI,p8PjsW_TYhQ,2lQnDO-cjsA,IoqxcJcox0A,JTvnR3Ubcvk,tKEIZE2rJu0,h0VqQZbcYb8,3b8ZEh2RWY0,BR9T3DG3PiQ,l0DVXtTUqME,9rKA3P6xgqg,Lvii80aFKlU,yTrXpbPqalQ,iTLdeykP23k,AjbVzOtDOvg,hf53tYbU-f0,1qKQF8J840Q,CorDN0zBMDo,D-C4eBfMMVw,RHsgKcuGb0k,LvCvDVooAqY,FzbAxkLsT8o,TKI4F1AtvJQ,TBmRQ0u-HY0,v1xZRrvCOSk,ZllVyaP9v6U,rpgGjkL0SwY,jdzir22MX98,D-S1k2HUpKI,usz3ce7qTro,k2I5RXVPFm4,4ybB9E7GXu4,rl_tzqvJizs,weN31K5RbiI,xu-nvS75Ygw,dfYzgzDZLCc,R2H7xERB6Zg,UNoB4J_k_dg,tOV7nH7Q1Do,AKyF9apzsmQ,RyKjTLR-HgU,ZPUN1Lpi4Ak&loop=1&autoplay=1&mute=1&rel=0&enablejsapi=1';function setVideoBox(lang){var fr=document.getElementById('video-box-fr'),en=document.getElementById('video-box-en');if(!fr||!en)return;var showFr=lang!=='en';fr.style.display=showFr?'':'none';en.style.display=showFr?'none':'';var f=document.getElementById('video-frame-fr'),e=document.getElementById('video-frame-en');if(showFr){if(!f.getAttribute('src'))f.src=VIDEO_FR;e.removeAttribute('src');}else{if(!e.getAttribute('src'))e.src=VIDEO_EN;f.removeAttribute('src');}}function linkPortalMentions(root){var links={"Fame Software":"https://thefamecorporation.github.io/famesoftware/","The Fame Corporation":"https://thefamecorporation.github.io/thefamecorporation/","Steve Fame":"https://thefamecorporation.github.io/stevefame/"};var names=Object.keys(links);var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){if(!n.nodeValue||!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;var p=n.parentNode;if(!p)return NodeFilter.FILTER_REJECT;var t=p.nodeName;if(t==='A'||t==='SCRIPT'||t==='STYLE'||t==='TITLE')return NodeFilter.FILTER_REJECT;return NodeFilter.FILTER_ACCEPT;}});var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);nodes.forEach(function(n){var cur=n;for(;;){var text=cur.nodeValue,idx=-1,name=null;names.forEach(function(nm){var i=text.indexOf(nm);if(i!==-1&&(idx===-1||i<idx)){idx=i;name=nm;}});if(idx===-1)break;var parent=cur.parentNode;var before=document.createTextNode(text.slice(0,idx));var a=document.createElement('a');a.href=links[name];a.textContent=name;var after=document.createTextNode(text.slice(idx+name.length));parent.insertBefore(before,cur);parent.insertBefore(a,cur);parent.insertBefore(after,cur);parent.removeChild(cur);cur=after;}});}
+var VIDEO_FR='https://www.youtube-nocookie.com/embed/QOiVYK8sGHg?playlist=QOiVYK8sGHg,Z5Iv3YtQA1c,Ic4ay2OJpiA,K3HeAH8mTAc,BP_lNYZ7pdY,3wXhbl2RDNs,pD82wf2phiQ,DvnTv8ZHx_U,hkROQm2ry8o,etfPDAq1Lts,CpQZdis9_6Y,nGhaU7hY7H8,rjsL4R6BfNI,psHJnv7hcPc,oRtfU2AjkB0,1pfLmTKpc9A,7DDIomamVS0,WC6DprYg51A,sU433PboRxM,hDITcNoyB0U,aBeYB1DFqhc,Jp-y-GYGu8A,oM867BINd1Y,rAreAM1yS68,2yPHJy_XOfs,gaaymwHLHwI,hCtM4JW902I,Xp_N0xga-2w,3zrgYsIwZ3g,mOWoi1rg6GQ,UPbSglbkjNk,UtFq6m-xc9s,rEe6V7lknM4,PWed1VhBB3Y,WztcAWBK0zA,Fsk-TThmTH8,e0-xlsoaz6o,ifzz1ZsNDP0,HPjujTfs6wE,RjS7rF7KtvQ,gZOOsPrUBWE,dv3JFpkhr58,tzVOtHXyT0g,rRGHAoPCdFQ,CwpVVIlQkj4,UKnQDfW-aTo,R2wgDpTddnk&loop=1&mute=1&rel=0&enablejsapi=1';var VIDEO_EN='https://www.youtube-nocookie.com/embed/cfn8u8vzfiI?playlist=cfn8u8vzfiI,-FZSdG8DQe0,eqsfvh3ZmGs,PanBiYNd7N4,UoegIsE2EfI,ZdJZDmCruv0,TXn5Y2rCKbA,sbTEEZbspgc,cROI1AP1Zpk,IGUEg7vzPVw,SxMo1nsqkDE,6J2y2GNM4Ks,U20OgHXSorA,TdTS7NN56yg,CAyZCcKMM1s,gNodlf7lCXw,kWrmyWgNLB8,3EOLBV41uGs,1Zwivt-XJ9c,FjNChwz0sWQ,xsvLKnTJa_c,UCPp5Pp_d2o,_rSUqIQzx1g,QtYVLR6k1Jc,sKWwj0_VJxc,hxqNpp12CyQ,-hZtdjVmipE,XBZrwpcJdpE,oR7rjlBQMhA,6hL6YSJIIdQ,UndHT7J1Ss4,fSlXhDIdwgM,NgfoJrShdpw,aRw5ZwAtqjo,6rFSRJ6tqpw,IeFeP6hN-i4,NnRSJAy-yMU,KnFnCAMek08,W-JiskP9un0,e6XQAx6Z6aI,fufRI_Fi1ak,0VhfOhK2DCU,61MOfgqmuIY,wSFLB4RMu4g,8TiXGG71StQ,SXpiRK80WYA,d4Gnz_wNkDE,8d-4wxa-1bs,Rs5BgPCsc7c,zwfJx9IFyl0,3CmGIUWkMPs,ZInqE5ayMcA,1hol2ycqr6M,TXDnB80Xgf0,j0gu88g1XfU,LiTxvcCjCbA,cjSxdMrNq8w,Kl3LZKVZLXY,rhQPCfSPXnk,9SpK772zURI,7860JVJFqWM,T40QU3Xl2q8,QLv3aAGg0hk,Gb_OZOEe7oA,GI2EZhgA9do,28__nVaV-hs,-fXvIHYb9rs,u6iiH0KtH3s,VEFcqLVkyzY,Lqq7pw0XhLo,LDZjK5lHmh8,8YcJD6R3kWc,EUKdjoQon5E,GL5ogGyLhIg,hOGmcauGmtM,fFBBbA8EZdA,8f16ZrEXTA8,loX_T58NUgw,6FIv8vysuaI,l_f12W2aHOU,RaFDnndOJk4,Rv8T5DZGetI,jAYqMViwqe0,GKvZ-vJ6E0w,gSPWLYGGqFY,mKml9vRiAKM,WUKLDtfmfLs,lTq1eXF035c,DBZU9CSbvcc,22q_wJ2OWc0,1zeVbv31JXM,SpUjlTs9a7A,Z1R2WQe7je0,PTxOjcLclBA,k5YkSjhB-A4,E9OdomRLkZA,DuJlbwf1dMQ,O5kXQxnScbs,QkR8D9zIhco,xuZt_-1Zego,kVs2FoUIlgc,4TP2zwIsa0M,Lm-fysnZSeI,GZnXuNNvJ3M,rzMlsiLo_PE,wuffRqYJjz0,IQ4MwBGgXwg,7rnwjfDAwOE,S3sqehMGsM0,fici6G9o33I,nAt-X9Dt8mk,8L42ri3-SRo,asP9zBZxbDE,tQ_PdceRU6Q,FExW6eJUxqg,Udt8yIyeQmM,FZsijTGwceE,SWJDY-PB_FQ,ErFtNLT9KBs,1N0ZNQqfEw8,Pm3U0JBv7sI,vQas6uExbaA,G8yFVrSplIw,ymDMG5mlxz8,VZap82tbb4w,-7MIGISgxLE,5KZSIbzOcac,JHPvWatkMqY,pQgzpzYIC3M,LAG9ICaSUdo,oKtv9L0UFRY,_pXq1AN7Gbs,saP0tRKzer8,LCPwcHikrFk,R7ePf6Z_pzA,R4mTMfaiCqw,YCx2siO-SEE,NliUV1ZHVZ0,SmQkKeZJHXs,ulrtzXAdTYA,6ie9VYQiZDI,AnvFQrmZdtw,1NjJs6-GC7I,_IeXKMrCgvA,NkEtNRnSjTY,x0qhQikBPHI,MDIXy6csV64,OoOE77vgdxM,x7o30SBwRiQ,EItyUN8Uisg,gLTelt9-2uA,BCnS0PSzaT0,xABveEn9zmw,cNxleFDBMuc,yw61IT2Nd8c,FZ61bUA7rOs,7e7fE1F5D9E,9ACtdU3LUKI,p8PjsW_TYhQ,2lQnDO-cjsA,IoqxcJcox0A,JTvnR3Ubcvk,tKEIZE2rJu0,h0VqQZbcYb8,3b8ZEh2RWY0,BR9T3DG3PiQ,l0DVXtTUqME,9rKA3P6xgqg,Lvii80aFKlU,yTrXpbPqalQ,iTLdeykP23k,AjbVzOtDOvg,hf53tYbU-f0,1qKQF8J840Q,CorDN0zBMDo,D-C4eBfMMVw,RHsgKcuGb0k,LvCvDVooAqY,FzbAxkLsT8o,TKI4F1AtvJQ,TBmRQ0u-HY0,v1xZRrvCOSk,ZllVyaP9v6U,rpgGjkL0SwY,jdzir22MX98,D-S1k2HUpKI,usz3ce7qTro,k2I5RXVPFm4,4ybB9E7GXu4,rl_tzqvJizs,weN31K5RbiI,xu-nvS75Ygw,dfYzgzDZLCc,R2H7xERB6Zg,UNoB4J_k_dg,tOV7nH7Q1Do,AKyF9apzsmQ,RyKjTLR-HgU,ZPUN1Lpi4Ak&loop=1&mute=1&rel=0&enablejsapi=1';function setVideoBox(lang){var fr=document.getElementById('video-box-fr'),en=document.getElementById('video-box-en');if(!fr||!en)return;var showFr=lang!=='en';fr.style.display=showFr?'':'none';en.style.display=showFr?'none':'';var f=document.getElementById('video-frame-fr'),e=document.getElementById('video-frame-en');if(showFr){if(!f.getAttribute('src'))f.src=VIDEO_FR;e.removeAttribute('src');}else{if(!e.getAttribute('src'))e.src=VIDEO_EN;f.removeAttribute('src');}}function linkPortalMentions(root){var links={"Fame Software":"https://thefamecorporation.github.io/famesoftware/","The Fame Corporation":"https://thefamecorporation.github.io/thefamecorporation/","Steve Fame":"https://thefamecorporation.github.io/stevefame/"};var names=Object.keys(links);var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){if(!n.nodeValue||!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;var p=n.parentNode;if(!p)return NodeFilter.FILTER_REJECT;var t=p.nodeName;if(t==='A'||t==='SCRIPT'||t==='STYLE'||t==='TITLE')return NodeFilter.FILTER_REJECT;return NodeFilter.FILTER_ACCEPT;}});var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);nodes.forEach(function(n){var cur=n;for(;;){var text=cur.nodeValue,idx=-1,name=null;names.forEach(function(nm){var i=text.indexOf(nm);if(i!==-1&&(idx===-1||i<idx)){idx=i;name=nm;}});if(idx===-1)break;var parent=cur.parentNode;var before=document.createTextNode(text.slice(0,idx));var a=document.createElement('a');a.href=links[name];a.textContent=name;var after=document.createTextNode(text.slice(idx+name.length));parent.insertBefore(before,cur);parent.insertBefore(a,cur);parent.insertBefore(after,cur);parent.removeChild(cur);cur=after;}});}
 /* R32 - setLang durci : ne jamais ecraser textContent quand l'element a des enfants (liens) ; ignorer les elements sans data-en (jamais 'undefined'). Regle : tout nouveau lien dans un conteneur [data-fr] doit avoir son texte dans la table linkPortalMentions de la page. Test de non-regression : le nombre de liens <a> est verifie a chaque bascule FR/EN (console.error si modifie). */
 function setLangText(e, v) { if (v == null) return; var kids = [], i, j, n; for (i = 0; i < e.childNodes.length; i++) { if (e.childNodes[i].nodeType === 1) kids.push(e.childNodes[i]); } if (!kids.length) { e.textContent = v; return; } var parts = [], rest = v, ok = true; for (i = 0; i < kids.length; i++) { var ct = kids[i].textContent; var idx = rest.indexOf(ct); if (idx < 0) { ok = false; break; } parts.push(rest.slice(0, idx)); rest = rest.slice(idx + ct.length); } if (!ok) return; parts.push(rest); var seg = 0, used = false; for (j = 0; j < e.childNodes.length; j++) { n = e.childNodes[j]; if (n.nodeType === 1) { seg++; used = false; } else if (n.nodeType === 3) { if (n.nodeValue.trim() === '') { /* blanc de mise en forme : intact */ } else if (!used && seg < parts.length) { n.nodeValue = parts[seg]; used = true; } else { n.nodeValue = ''; } } } }function setLang(l){var _nl=document.querySelectorAll('a').length;document.querySelectorAll('[data-fr]').forEach(function(e){setLangText(e,e.dataset[l]);});linkPortalMentions(document.body);document.documentElement.lang=(l==='fr')?'fr-CA':'en';setVideoBox(l);document.getElementById('btn-fr').classList.toggle('active',l==='fr');document.getElementById('btn-en').classList.toggle('active',l==='en');var shareText=l==='fr'?'R3R Production — 6 artistes. Un seul label.':'R3R Production — 6 artists. One label.';var portalUrl='https://thefamecorporation.github.io/r3rproduction/';document.getElementById('share-x').href='https://twitter.com/intent/tweet?url='+encodeURIComponent(portalUrl)+'&text='+encodeURIComponent(shareText);if(document.querySelectorAll('a').length!==_nl){console.error('setLang: nombre de liens modifie');}}
 function copyLink(){var url='https://thefamecorporation.github.io/r3rproduction/';var btn=document.getElementById('copy-link');var done=document.documentElement.lang==='en'?'Link copied!':'Lien copié !';function ok(){btn.textContent=done;setTimeout(function(){btn.textContent=document.documentElement.lang==='en'?'Copy link':'Copier le lien';},2000);}function fallback(){var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(ta);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(ok,fallback);}else{fallback();}}
