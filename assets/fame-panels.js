@@ -1,10 +1,33 @@
-/* fame-panels.js — panneaux partagés des 4 portails Fame Software (v1.1, 7 déc. 2026).
+/* fame-panels.js — panneaux partagés des portails Fame Software (v1.3.1, 7 déc. 2026).
  *
- * COPIE CANONIQUE : ~/workspace/fame-qa/fame-panels.js
+ * COPIE CANONIQUE : ~/workspace/fame-software/hyperliaison-16-sites/fame-panels-v1.3.js
  * Déployée telle quelle dans assets/ de chaque portail :
- *   thefamecorporation, r3rproduction, famesoftware, stevefame.
- * Les 4 copies doivent rester IDENTIQUES — toute correction se fait ici,
- * puis se recopie dans les 4 dépôts.
+ *   thefamecorporation/famesoftware, thefamecorporation/thefamecorporation,
+ *   r3rproduction/r3rproduction (v1.3.1, 7 déc. 2026).
+ * Les copies doivent rester IDENTIQUES — toute correction se fait ici,
+ * puis se recopie dans les dépôts.
+ *
+ * v1.3 (7 déc. 2026) : retour aux adresses EN LIGNE tant que le switch
+ *   n'est pas terminé — Steve Fame sur son ancienne adresse,
+ *   XchanGe sur r3rproduction.github.io/xchange/ (les adresses cibles du switch
+ *   répondaient 404). Registre SITES16, repli XchanGe et réécriture des anciens
+ *   liens mis à jour en conséquence ; à rebasculer vers les adresses cibles quand
+ *   le switch sera en ligne.
+ *
+ * v1.3.1 (7 déc. 2026) : bascule Steve Fame vers sa NOUVELLE adresse
+ *   r3rproduction.github.io/stevefame/ (en ligne, 200) — liste SITES16 et
+ *   réécriture corrigées : ancien -> nouveau. XchanGe RESTE sur
+ *   r3rproduction.github.io/xchange/ (adresse en ligne) tant que
+ *   sa nouvelle adresse répond 404 — ne pas basculer.
+ *
+ * v1.2 (7 déc. 2026) : hyper-liaison des 16 sites. Registre SITES16 :
+ * chaque site lie vers les 15 autres (« Nos portails » complétée à 16 liens
+ * au chargement, menu Écosystème et liens de pied de page complétés aussi).
+ * Nouvelles adresses du switch : Steve Fame -> r3rproduction.github.io/stevefame/,
+ * XchanGe -> sa nouvelle adresse sur thefamecorporation (mise en ligne en
+ * attente). XchanGe est signalée dans le
+ * panneau Multi-connecteurs comme 7e application en ligne mais non encore
+ * enregistrée dans /api/apps/status côté serveur (à enregistrer par Kit1).
  *
  * 1. Panneau OMEGA AI (#omega-ai) : question -> POST /api/omega/ask sur le
  *    serveur PRINCIPAL uniquement (un POST ne bascule jamais sur le secours,
@@ -31,6 +54,31 @@
 
   var SERVER = "https://fame-server.thastevefame.workers.dev";
   var BACKUP = "https://fame-server-backup.thastevefame.workers.dev";
+
+  /* Registre canonique des 16 sites — hyper-liaison (v1.3.1, 7 déc. 2026).
+   * Steve Fame a basculé vers sa NOUVELLE adresse r3rproduction.github.io/
+   * stevefame/ (en ligne, 200). XchanGe RESTE sur r3rproduction.github.io/
+   * xchange/ (adresse en ligne) tant que sa nouvelle adresse
+   * répond 404 — ne pas basculer XchanGe avant sa mise en ligne.
+   * Même liste dans ~/workspace/fame-software/hyperliaison-16-sites/registre-16-sites.json */
+  var SITES16 = [
+    { name: "Fame Software", url: "https://thefamecorporation.github.io/famesoftware/", cat: "portail" },
+    { name: "The Fame Corporation", url: "https://thefamecorporation.github.io/thefamecorporation/", cat: "portail" },
+    { name: "R3R Production", url: "https://thefamecorporation.github.io/r3rproduction/", cat: "portail" },
+    { name: "Steve Fame", url: "https://r3rproduction.github.io/stevefame/", cat: "artiste" },
+    { name: "Fame Style", url: "https://r3rproduction.github.io/famestyle/", cat: "artiste" },
+    { name: "Chikas", url: "https://r3rproduction.github.io/chikas/", cat: "artiste" },
+    { name: "El-Padré de la Cornus", url: "https://r3rproduction.github.io/elpadredelacornus/", cat: "artiste" },
+    { name: "King Cognac Bear", url: "https://r3rproduction.github.io/kingcognacbear/", cat: "artiste" },
+    { name: "F.T.N.", url: "https://r3rproduction.github.io/ftn/", cat: "artiste" },
+    { name: "Relay", url: "https://thefamecorporation.github.io/relay/", cat: "application" },
+    { name: "OMEGA AI", url: "https://thefamecorporation.github.io/omega-ai/", cat: "application" },
+    { name: "MarketPulse", url: "https://thefamecorporation.github.io/marketpulse/", cat: "application" },
+    { name: "Business Ultimum", url: "https://thefamecorporation.github.io/business-ultimum/", cat: "application" },
+    { name: "Bunkers OS Zeta", url: "https://thefamecorporation.github.io/bunkers-os-zeta/", cat: "application" },
+    { name: "WB1", url: "https://thefamecorporation.github.io/wb1/", cat: "application" },
+    { name: "XchanGe", url: "https://r3rproduction.github.io/xchange/", cat: "application" }
+  ];
   var TIMEOUT_MS = 8000;
 
   function lang() { return document.documentElement.lang === "en" ? "en" : "fr"; }
@@ -242,6 +290,27 @@
             html += rowLink(name, url, badge(online ? t("En ligne", "Online") : t("Hors ligne", "Offline"), online ? "ok" : "bad"),
               (ms != null ? ms + " ms" : "") + (app.error ? " · " + app.error : ""));
           });
+          /* v1.3 : XchanGe, 7e application, en ligne mais absente de
+             /api/apps/status (vérifié 7 déc. 2026, serveur v1.3.41 : 6 apps
+             seulement). Affichée honnêtement comme non enregistrée, avec
+             lien cliquable vers son adresse en ligne, jusqu'à ce que le
+             serveur l'enregistre (travail backend, Kit1). */
+          var xcInList = list.some(function (a) {
+            var n = String(a.app || a.name || a.id || "").toLowerCase();
+            var u = String(a.url || a.href || "");
+            return n.indexOf("xchange") !== -1 || u.indexOf("/xchange") !== -1;
+          });
+          if (!xcInList) {
+            html += rowLink("XchanGe", "https://r3rproduction.github.io/xchange/",
+              badge(t("Non enregistré", "Not registered"), "warn"),
+              t("7e application, en ligne — absente de /api/apps/status, à enregistrer côté serveur.",
+                "7th app, online — missing from /api/apps/status, to be registered server-side."));
+          }
+          html += row(t("Les 16 sites — hyper-liaison", "The 16 sites — hyper-linked"),
+            badge("16 / 16 " + t("liens", "links"), "ok"),
+            t("Registre SITES16 : chaque site lie vers les 15 autres — voir « Nos portails ».",
+              "SITES16 registry: every site links to the other 15 — see “Our portals”."));
+
         } else if (a.online_count != null || a.total != null) {
           html += row(t("Applications", "Applications"),
             badge((a.online_count != null ? a.online_count : "?") + " / " + (a.total != null ? a.total : "6") + " " + t("en ligne", "online"),
@@ -283,4 +352,97 @@
     if (refreshBtn) refreshBtn.addEventListener("click", checkConnectors);
     checkConnectors();
   }
+
+  /* ---------------- 3. Hyper-liaison des 16 sites (v1.3.1) ----------------
+   * Complète au chargement, depuis SITES16, les listes de liens du site :
+   *  - section #nos-portails (ul.portails-liste) : 16 liens, texte « seize sites »
+   *  - paragraphes .eco-links : 16 liens
+   *  - menu latéral #fsnav-panel, groupe « Écosystème » : liens manquants ajoutés
+   * Aucun lien existant n'est supprimé : seuls les liens absents sont ajoutés
+   * et l'ancienne adresse Steve Fame est remplacée par la nouvelle.
+   * Ne touche pas aux sections de contenu (discographies, prix, etc.). */
+  function renderSites16() {
+    var i, j, links, hrefs = {};
+    function hasLink(root, url) {
+      if (!root) return false;
+      var as = root.getElementsByTagName("a");
+      for (var k = 0; k < as.length; k++) {
+        if (as[k].getAttribute("href") === url) return true;
+      }
+      return false;
+    }
+    /* v1.3.1 : sens INVERSÉ par rapport à la v1.3 — l'ancienne adresse
+     * Steve Fame est réécrite vers la NOUVELLE (en ligne). XchanGe n'est
+     * PAS touchée : sa nouvelle adresse répond encore 404, ses liens
+     * restent sur l'adresse en ligne (r3rproduction.github.io/xchange/). */
+    function fixOldSteveFame(root) {
+      if (!root) return;
+      var as = root.getElementsByTagName("a");
+      for (var k = 0; k < as.length; k++) {
+        if (as[k].getAttribute("href") === "https://thefamecorporation.github.io/stevefame/") {
+          as[k].setAttribute("href", "https://r3rproduction.github.io/stevefame/");
+        }
+        if (as[k].getAttribute("href") === "https://thefamecorporation.github.io/stevefame") {
+          as[k].setAttribute("href", "https://r3rproduction.github.io/stevefame");
+        }
+      }
+    }
+    /* 3a. Section Nos portails */
+    var portails = document.getElementById("nos-portails");
+    if (portails) {
+      fixOldSteveFame(portails);
+      var ul = portails.querySelector("ul");
+      if (ul && !ul.getAttribute("data-sites16")) {
+        var html = "";
+        for (i = 0; i < SITES16.length; i++) {
+          html += '<li><a href="' + esc(SITES16[i].url) + '">' + esc(SITES16[i].name) + "</a></li>";
+        }
+        ul.innerHTML = html;
+        ul.setAttribute("data-sites16", "v1.3.1");
+      }
+      var intro = portails.querySelector("p");
+      if (intro) {
+        intro.setAttribute("data-fr", "Les seize sites de l'écosystème Fame Software, tous reliés entre eux.");
+        intro.setAttribute("data-en", "The sixteen sites of the Fame Software ecosystem, all linked to each other.");
+        intro.textContent = lang() === "en"
+          ? "The sixteen sites of the Fame Software ecosystem, all linked to each other."
+          : "Les seize sites de l'écosystème Fame Software, tous reliés entre eux.";
+      }
+    }
+    /* 3b. Paragraphes de liens de pied de page (.eco-links) */
+    var ecos = document.querySelectorAll(".eco-links");
+    for (i = 0; i < ecos.length; i++) {
+      fixOldSteveFame(ecos[i]);
+      if (ecos[i].getAttribute("data-sites16")) continue;
+      var parts = [];
+      for (j = 0; j < SITES16.length; j++) {
+        parts.push('<a href="' + esc(SITES16[j].url) + '" target="_blank" rel="noopener">' + esc(SITES16[j].name) + "</a>");
+      }
+      ecos[i].innerHTML = parts.join(" · ");
+      ecos[i].setAttribute("data-sites16", "v1.3.1");
+    }
+    /* 3c. Menu latéral, groupe Écosystème (dernier <ul> du panneau) */
+    var panel = document.getElementById("fsnav-panel");
+    if (panel) {
+      fixOldSteveFame(panel);
+      var uls = panel.getElementsByTagName("ul");
+      var ecoUl = uls.length ? uls[uls.length - 1] : null;
+      if (ecoUl && !ecoUl.getAttribute("data-sites16")) {
+        for (i = 0; i < SITES16.length; i++) {
+          if (!hasLink(ecoUl, SITES16[i].url)) {
+            var li = document.createElement("li");
+            var a = document.createElement("a");
+            a.className = "fsnav-item";
+            a.href = SITES16[i].url;
+            a.textContent = SITES16[i].name;
+            li.appendChild(a);
+            ecoUl.appendChild(li);
+          }
+        }
+        ecoUl.setAttribute("data-sites16", "v1.3.1");
+      }
+    }
+  }
+  try { renderSites16(); } catch (e) { /* la page reste utilisable sans la complétion */ }
+
 })();
