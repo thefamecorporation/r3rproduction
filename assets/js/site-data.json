@@ -1,0 +1,66 @@
+{
+  "id": "r3rproduction",
+  "name": "R3R Production",
+  "category": "portail",
+  "url": "https://thefamecorporation.github.io/r3rproduction/",
+  "tagline": {
+    "fr": "Le label de The Fame Corporation : 6 artistes, des sorties et des téléchargements MP3.",
+    "en": "The Fame Corporation's label: 6 artists, releases and MP3 downloads."
+  },
+  "status": "en ligne",
+  "updatedAt": "2026-12-08T03:01:08Z",
+  "source": "Page en ligne vérifiée 8 déc. 2026 ; grille MP3 unifiée (correctif 7)",
+  "prices": [
+    {
+      "label": "Chanson",
+      "price": "0,50 $ CA"
+    },
+    {
+      "label": "Album — 1 titre",
+      "price": "0,50 $ CA"
+    },
+    {
+      "label": "Album — 2 à 5 titres",
+      "price": "1,79 $ CA"
+    },
+    {
+      "label": "Album — 6 titres et plus",
+      "price": "4,20 $ CA"
+    },
+    {
+      "label": "Forfait 5 chansons",
+      "price": "1,79 $ CA"
+    },
+    {
+      "label": "Forfait 25 chansons",
+      "price": "7,90 $ CA"
+    }
+  ],
+  "releases": [
+    {
+      "title": "FUSION PURE — Chikas (EP, 5 titres)",
+      "date": "2026-12-04",
+      "kind": "ep"
+    },
+    {
+      "title": "Zone du Gourou — El-Padré de la Cornus (album, 20 titres)",
+      "date": "2026-12-04",
+      "kind": "album"
+    }
+  ],
+  "counts": {
+    "artistes": 6
+  },
+  "links": {},
+  "artists": [
+    "stevefame",
+    "famestyle",
+    "chikas",
+    "elpadredelacornus",
+    "kingcognacbear",
+    "ftn"
+  ],
+  "generatedAt": "2026-12-08T03:15:00-05:00",
+  "dataPath": "assets/js/site-data.json",
+  "repo": "thefamecorporation/r3rproduction"
+}
